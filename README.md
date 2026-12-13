@@ -1,16 +1,52 @@
-## Hi there 👋
+Hi, I'm Syed Akhelsha 👋
 
-<!--
-**syedakhelsha/syedakhelsha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- Passionate about programming and technology.
+- Interested in Web Development, AI and Machine Learning.
+- Enjoy building practical projects and solving real-world problems.
+- Continuously improving my technical skills.
+
+Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- C Programming
+- Node.js
+- Express.js
+- Supabase
+- Git & GitHub
+
+My Projects
+
+🌱 Smart Anganwadi
+
+Diet & Nutrition Awareness System.
+
+- Child registration
+- Growth monitoring
+- Diet planning
+- Nutrition awareness
+- Worker and parent authentication
+
+🔗 Live Website: https://smart-anganwadi.onrender.com
+
+🔗 Source Code: https://github.com/syedakhelsha/smart-anganwadi
+
+Currently Learning
+
+- Python
+- Artificial Intelligence & Machine Learning
+- Data Structures and Algorithms
+- Advanced Web Development
+
+My Goal
+
+To become a skilled software engineer and build innovative solutions that solve real-world problems.
+
+⭐ Thanks for visiting my profile!

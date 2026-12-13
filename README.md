@@ -1,3 +1,4 @@
+![Syed Akhelsha GitHub Banner](images/profile-banner.png)
 Hi, I'm Syed Akhelsha 👋
 
 🎓 B.E. Artificial Intelligence & Machine Learning Student

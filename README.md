@@ -65,3 +65,30 @@ To become a skilled software engineer and build innovative solutions that solve 
 "GitHub Stats" (https://github-readme-stats.vercel.app/api?username=syedakhelsha&show_icons=true&theme=tokyonight)
 
 "Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=syedakhelsha&layout=compact&theme=tokyonight)
+---
+
+🚀 Featured Project
+
+🌱 SMART ANGANWADI
+
+Diet & Nutrition Awareness System
+
+A web application designed to help Anganwadi workers and parents manage children's nutrition and growth information.
+
+Key Features:
+
+- 👶 Child Registration
+- 📈 Growth Monitoring
+- 🥗 Diet Planning
+- 📚 Food Library
+- 📊 Reports Dashboard
+- 🔐 Secure Login and Authentication
+
+Technologies Used:
+HTML | CSS | JavaScript | Node.js | Express.js | Supabase
+
+🌐 Live Website: https://smart-anganwadi.onrender.com
+
+💻 Source Code: https://github.com/syedakhelsha/smart-anganwadi
+
+---
